@@ -1,7 +1,7 @@
 # Snootlab Encoder Remote Controller
 
 **Date:** February 21, 2026  
-**Author:** Team Antipodes, Terra Nova High School FIRST Tech Challenge team #4529
+**Author:** Team Antipodes, Terra Nova High School FIRST Tech Challenge team #4529 (Jishnu Bagchi: Reviewer and Editing Engineer)
 
 ## Overview
 Arduino-based wireless remote controller using a Snootlab rotary encoder for maglev vehicle throttle control.
